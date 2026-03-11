@@ -1,0 +1,62 @@
+# Виртуальное окружение
+.venv/
+venv/
+env/
+ENV/
+
+# Файлы базы данных 
+*.sqlite3
+*.db
+
+# Директория с медиа-файлами (загруженные изображения)
+/media/
+/media/images/
+/media/phones/
+
+# Директория со статическими файлами
+/static/
+/staticfiles/
+
+# Файлы с локальными настройками
+local_settings.py
+.env
+*.env
+
+# Папка с миграциями 
+# phones/migrations/
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Логи
+*.log
+/logs/
+
+# Кеши Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Дистрибутивы и сборки
+/dist/
+/build/
+*.egg-info/
+
+# Файлы, созданные во время тестов
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Временные файлы
+*.tmp
+*.bak
+*.orig
+
+# Файлы конфигурации PostgreSQL 
+pg_hba.conf
+postgresql.conf
